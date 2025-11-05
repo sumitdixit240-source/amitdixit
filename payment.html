@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment | Amit Kumar Dixit & Associates</title>
+    <!-- Internal CSS -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f7f9fb;
+            color: #333;
+            text-align: center;
+            scroll-behavior: smooth;
+        }
+        header, footer { background-color: #1a3a6b; color: #fff; padding: 1rem 0; }
+        header a, footer a { color: #d4af37; text-decoration: none; font-weight: bold; }
+        header a:hover, footer a:hover { color: #fff; }
+        .container { max-width: 600px; margin: 2rem auto; padding: 2rem; background: #fff; border-radius: 12px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); }
+        h2 { color: #1a3a6b; margin-bottom: 1.5rem; border-bottom: 3px solid #d4af37; display: inline-block; padding-bottom: 4px; }
+        p { margin-bottom: 1rem; font-size: 1.1rem; color: #555; }
+        .qr-code { max-width: 250px; width: 100%; margin: 1rem 0; }
+        .upi-details { font-weight: bold; margin-bottom: 1rem; }
+        .back-link { display: inline-block; margin-top: 1.5rem; color: #1a3a6b; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+
+<header>
+    <a href="services.html">← Back to Services</a>
+    <h1>Payment</h1>
+</header>
+
+<div class="container">
+    <h2>Complete Your Payment</h2>
+    <p id="service-name">Service: </p>
+    <p class="upi-details">UPI ID: amitdixit@upi</p>
+    <img src="https://placehold.co/250x250?text=QR+Code" alt="QR Code" class="qr-code">
+    <p>Scan the QR code or use the UPI ID to pay securely.</p>
+    <a href="index.html" class="back-link">← Back to Home</a>
+</div>
+
+<script>
+    // Show selected service name dynamically
+    const params = new URLSearchParams(window.location.search);
+    const service = params.get('service');
+    if(service) {
+        document.getElementById('service-name').textContent = `Service: ${service}`;
+    }
+</script>
+
+<footer>
+    <p>Office: Near Yashoda Hospital, Naya Khand, Rail Vihar, Indirapuram, Ghaziabad.</p>
+    <p>&copy; 2025 Amit Kumar Dixit & Associates</p>
+</footer>
+
+</body>
+</html>

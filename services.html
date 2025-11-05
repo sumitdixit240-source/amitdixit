@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Services | Amit Kumar Dixit & Associates</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background-color: #f7f9fb;
+        color: #333;
+        scroll-behavior: smooth;
+    }
+
+    header, footer {
+        background-color: #1a3a6b;
+        color: #fff;
+        text-align: center;
+        padding: 1rem 0;
+    }
+
+    header a {
+        color: #d4af37;
+        text-decoration: none;
+        font-weight: bold;
+        display: inline-block;
+        margin-bottom: 0.5rem;
+    }
+
+    header a:hover { color: #fff; }
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem 1rem;
+    }
+
+    h2 {
+        color: #1a3a6b;
+        margin-bottom: 2rem;
+        border-bottom: 3px solid #d4af37;
+        display: inline-block;
+        padding-bottom: 4px;
+    }
+
+    .services-grid {
+        display: grid;
+        gap: 1.5rem;
+    }
+
+    @media(min-width:768px){ .services-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media(min-width:1024px){ .services-grid { grid-template-columns: repeat(3, 1fr); } }
+
+    .service-card {
+        background: #fff;
+        padding: 1.5rem;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        position: relative;
+        transition: transform 0.3s, box-shadow 0.3s;
+        cursor: pointer;
+    }
+
+    .service-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    .service-card h3 {
+        color: #1a3a6b;
+        margin-bottom: 0.75rem;
+    }
+
+    .service-card p {
+        color: #555;
+        margin-bottom: 1rem;
+    }
+
+    .btn-pay {
+        background: #d4af37;
+        color: #1a3a6b;
+        padding: 0.75rem;
+        text-align: center;
+        border-radius: 8px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: background 0.3s;
+    }
+
+    .btn-pay:hover {
+        background: #ffc107;
+    }
+
+    footer p { margin: 0.25rem 0; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+
+<header>
+    <a href="index.html">← Back to Home</a>
+    <h1>Amit Kumar Dixit & Associates | Services</h1>
+</header>
+
+<div class="container">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+
+        <div class="service-card" onclick="window.location.href='payment.html?service=Income+Tax+Filing'">
+            <h3>Income Tax Filing 💵</h3>
+            <p>Professional assistance for ITR filing, accurate and timely submission.</p>
+            <a href="payment.html?service=Income+Tax+Filing" class="btn-pay">Pay Now</a>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='payment.html?service=GST+Compliance'">
+            <h3>GST Compliance 🧾</h3>
+            <p>Monthly/Quarterly GST return filing and compliance support for businesses.</p>
+            <a href="payment.html?service=GST+Compliance" class="btn-pay">Pay Now</a>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='payment.html?service=Corporate+Compliance'">
+            <h3>Corporate Compliance 🏛️</h3>
+            <p>Annual compliance for companies including ROC filings and statutory reports.</p>
+            <a href="payment.html?service=Corporate+Compliance" class="btn-pay">Pay Now</a>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='payment.html?service=Audit+Services'">
+            <h3>Audit Services 🔍</h3>
+            <p>Comprehensive audits for SMEs and corporates with detailed reports.</p>
+            <a href="payment.html?service=Audit+Services" class="btn-pay">Pay Now</a>
+        </div>
+
+        <div class="service-card" onclick="window.location.href='payment.html?service=Startup+Advisory'">
+            <h3>Startup Advisory 🚀</h3>
+            <p>Guidance on company registration, taxation, and finance for new startups.</p>
+            <a href="payment.html?service=Startup+Advisory" class="btn-pay">Pay Now</a>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    <p>Office: Near Yashoda Hospital, Naya Khand, Rail Vihar, Indirapuram, Ghaziabad.</p>
+    <p>&copy; 2025 Amit Kumar Dixit & Associates</p>
+</footer>
+
+</body>
+</html>
